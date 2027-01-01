@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 385" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Windows workspace and paired Android assistant</title>
+  <desc id="desc">A chalk diagram shows a Windows billing workspace linked to a phone on a private network.</desc>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0V7" stroke="#b5d69e" stroke-opacity=".35" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Original chalk illustration, not a product screenshot -->
+    <path d="M32 73 Q31 66 42 65 L320 62 Q329 62 330 73 L332 258 Q331 267 321 268 L40 270 Q32 268 32 259Z" fill="#26312e" stroke="#ede9d9" stroke-width="3"/>
+    <path d="M36 76 L37 259 Q37 264 45 264 L321 262 M45 69 L318 67" stroke="#ede9d9" stroke-opacity=".43" stroke-width="1.4"/>
+    <path d="M46 87 L315 84 L316 242 L46 245Z" stroke="#b6d5de" stroke-width="2"/>
+    <path d="M47 110 L314 108 M109 111 L110 241" stroke="#b6d5de" stroke-width="1.7"/>
+    <g stroke="#b6d5de" stroke-width="2">
+      <path d="M57 98 L90 97 M59 125 L95 124 M58 140 L93 139 M58 155 L88 155 M59 170 L94 169"/>
+    </g>
+    <g stroke="#ede9d9" stroke-width="1.8" opacity=".8">
+      <path d="M125 129 L221 128 M125 146 L295 145 M125 161 L295 160 M125 176 L295 175 M125 191 L295 190"/>
+    </g>
+    <path d="M126 223 L173 222 L173 209 L188 208 L188 222 L205 222 L205 203 L220 203 L220 222 L237 221 L237 197 L253 197 L253 221 L271 221 L271 205 L288 205 L288 221Z" fill="url(#hatch)" stroke="#b5d69e" stroke-width="1.8"/>
+    <path d="M31 270 L17 285 Q16 291 30 292 L333 289 Q346 288 341 281 L332 268 M125 273 L132 279 L217 278 L224 271" stroke="#ede9d9" stroke-width="2.6"/>
+    <path d="M350 154 Q378 142 390 160 Q405 174 421 162 M413 157 L422 161 L417 170" stroke="#e9c878" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <path d="M397 99 Q396 90 405 88 L475 89 Q485 89 486 101 L487 260 Q487 268 477 269 L408 270 Q398 270 398 261Z" fill="#29342f" stroke="#ede9d9" stroke-width="3"/>
+    <path d="M406 108 L478 108 L479 248 L406 249Z" stroke="#b5d69e" stroke-width="1.8"/>
+    <path d="M429 98 L454 98 M438 259 L450 259 M416 123 L464 123 M416 137 L464 137 M416 151 L448 151" stroke="#b5d69e" stroke-width="2"/>
+    <path d="M418 225 L428 205 L440 216 L453 186 L467 201" stroke="#eeab91" stroke-width="2.6"/>
+    <path d="M45 52 Q122 46 194 49 M403 77 Q444 73 480 77" stroke="#e9c878" stroke-width="1.5" opacity=".75"/>
+    <g fill="#ede9d9" font-family="Segoe Print, Bradley Hand, cursive" font-size="17">
+      <text x="67" y="322">Windows workspace</text>
+      <text x="387" y="296">Android</text>
+    </g>
+    <g fill="#e9c878" font-family="Segoe Print, Bradley Hand, cursive" font-size="14">
+      <text x="160" y="356">Private connection</text>
+    </g>
+    <path d="M157 344 Q227 338 301 341" stroke="#e9c878" stroke-width="1.7"/>
+    <g transform="translate(414 319) rotate(-22)">
+      <path d="M0 1 L39 0 L41 7 L1 9Z" fill="#a7cbd7" stroke="#d6e6e7" stroke-width="1"/>
+      <path d="M3 4 L37 3" stroke="#f2efdf" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="2 2"/>
+    </g>
+    <g transform="translate(426 343) rotate(9)">
+      <path d="M0 1 L38 0 L40 8 L1 9Z" fill="#dfa5ad" stroke="#f0c4c4" stroke-width="1"/>
+      <path d="M4 5 L36 4" stroke="#f2efdf" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="2 2"/>
+    </g>
+  </g>
+</svg>

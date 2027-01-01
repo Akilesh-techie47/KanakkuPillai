@@ -1,0 +1,1 @@
+{"shop_id": "demo", "revision": 1, "payload": {"captured_at": "2026-12-21T10:48:11.260253+00:00", "products": [{"id": 1, "name": "USB cable", "product_code": "TE-1", "quantity": 8, "selling_price": 100.0}], "sales": [{"day": "2026-12-21", "documents": 1, "revenue": 200.0, "profit": 80.0}]}, "received_at": "2026-12-21T10:48:11.280792+00:00"}

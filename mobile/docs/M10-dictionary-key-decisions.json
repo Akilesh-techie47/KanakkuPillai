@@ -1,0 +1,512 @@
+{
+  "provenance": {
+    "input_catalogue_sha256": "bbfe5f8a50a00ded7e3aea74e5b864cfdf215f1b3d25fef9a63346d2d833f90f",
+    "review_sha256": "9aa719c1c100454a1cf9b90c734aaff364c9f81551242ef2e6d84a102d9455a3",
+    "review_scope": "M6 preview only; recommendations, not certified translations",
+    "page_basis": "1-based PDF file pages supplied by bounded reviewer; no direct PDF access"
+  },
+  "adopted": 2,
+  "retained": 48,
+  "rows": [
+    {
+      "locale": "ta",
+      "key": "stock",
+      "current": "இருப்பு",
+      "proposed": "இருப்பு",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "stock p234, OCR fragment refers to stock in trade, not reliably readable; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "inventory",
+      "current": "சரக்கிருப்பு",
+      "proposed": "சரக்கு இருப்பு",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "stock p234 related; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "inventory_valuation",
+      "current": "சரக்கு மதிப்பீடு",
+      "proposed": "சரக்கு மதிப்பீடு",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "stock / take stock p234 related, OCR damaged; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "receipts",
+      "current": "ரசீதுகள்",
+      "proposed": "ரசீதுகள்",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "receipt p40 lead, actual equivalent illegible; modern familiar term",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "tax_policy",
+      "current": "வரி கொள்கை",
+      "proposed": "வரிக் கொள்கை",
+      "status": "adopted_as_uncertified_editorial_draft",
+      "reason": "Tamil grammatical compound; equivalent tax policy action, no legal claim.",
+      "evidence_note": "tax-related words p289 lead only; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "purchases",
+      "current": "கொள்முதல்கள்",
+      "proposed": "கொள்முதல்",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "A–Q absent; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "quoted_discount",
+      "current": "தள்ளுபடி: {amount}",
+      "proposed": "தள்ளுபடி: {amount}",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "A–Q absent; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "cashier",
+      "current": "பணப் பொறுப்பாளர்",
+      "proposed": "காசாளர்",
+      "status": "adopted_as_uncertified_editorial_draft",
+      "reason": "More precise standard Tamil role name for cashier; avoids broad cash-responsibility label.",
+      "evidence_note": "A–Q absent; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "supplier",
+      "current": "சப்ளையர்",
+      "proposed": "வழங்குநர்",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "not reliably located; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ta",
+      "key": "signin",
+      "current": "உள்நுழை",
+      "proposed": "உள்நுழைக",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "computer sense absent/unverified; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "quoted_discount",
+      "current": "తగ్గింపు: {amount}",
+      "proposed": "తగ్గింపు: {amount}",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "discount p82; legacy-font unreadable",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "receipts",
+      "current": "రసీదులు",
+      "proposed": "రసీదులు",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "receipt compound p54; no standalone sense verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "purchases",
+      "current": "కొనుగోళ్లు",
+      "proposed": "కొనుగోళ్లు",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "hire purchase p115, distinct financial product; UI general purchase not verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "billing",
+      "current": "బిల్లింగ్",
+      "proposed": "బిల్లింగ్",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "invoice p125, distinct term; modern loanword draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "inventory",
+      "current": "ఇన్వెంటరీ",
+      "proposed": "నిల్వ సరుకులు",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "cash balance p49 not inventory; no trade stock headword verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "stock",
+      "current": "నిల్వ",
+      "proposed": "నిల్వ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no exact trade sense verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "cashier",
+      "current": "క్యాషియర్",
+      "proposed": "నగదు లావాదేవీల నిర్వాహకుడు",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "cash p49 index lead; UI role draft, consider shorter label",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "supplier",
+      "current": "సరఫరాదారు",
+      "proposed": "సరఫరాదారు",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no exact lead verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "tax_policy",
+      "current": "పన్ను విధానం",
+      "proposed": "పన్ను విధానం",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "tax in compound p18/p48 only; standalone meaning not verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "te",
+      "key": "signin",
+      "current": "సైన్ ఇన్ చేయండి",
+      "proposed": "లాగిన్ చేయండి",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "computer sense not verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "receipts",
+      "current": "രസീതുകൾ",
+      "proposed": "രസീതുകൾ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "receipt p197 transliteration raSiita, lexical corroboration; plural modern adaptation",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "quoted_discount",
+      "current": "കിഴിവ്: {amount}",
+      "proposed": "കിഴിവ്: {amount}",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "discount p77 kiZiva, lexical corroboration",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "tax_policy",
+      "current": "നികുതി നയം",
+      "proposed": "നികുതി നയം",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "tax p236 nikuti, lexical corroboration; compound adapted",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "new_sale",
+      "current": "പുതിയ വിൽപ്പന",
+      "proposed": "പുതിയ വിൽപ്പന",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "sale p206 vikRayaM, formal synonym; modern UI adaptation",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "review_cash_sale",
+      "current": "പണ വിൽപ്പന പരിശോധിക്കുക",
+      "proposed": "പണമായുള്ള വിൽപ്പന പരിശോധിക്കുക",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "cash p47 paNaM and sale p206, related lexically; modern action draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "stock",
+      "current": "സ്റ്റോക്ക്",
+      "proposed": "ശേഖരം",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no exact trade sense verified, modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "inventory",
+      "current": "ഇൻവെന്ററി",
+      "proposed": "സ്റ്റോക്ക് പട്ടിക",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no exact headword verified; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "purchases",
+      "current": "വാങ്ങലുകൾ",
+      "proposed": "വാങ്ങലുകൾ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no exact headword verified, modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "supplier",
+      "current": "വിതരണക്കാരൻ",
+      "proposed": "വിതരണക്കാരൻ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "not verified; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "ml",
+      "key": "signin",
+      "current": "സൈൻ ഇൻ ചെയ്യുക",
+      "proposed": "പ്രവേശിക്കുക",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "modern UI adaptation, computer sense not verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "stock",
+      "current": "ದಾಸ್ತಾನು",
+      "proposed": "ದಾಸ್ತಾನು",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "stock p585 explicitly refers to trade goods on hand, extracted phrase readable; shorter original UI adaptation",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "inventory",
+      "current": "ದಾಸ್ತಾನು",
+      "proposed": "ದಾಸ್ತಾನು ಪಟ್ಟಿ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "stock p585 related, inventory modern UI sense draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "tax_policy",
+      "current": "ತೆರಿಗೆ ನೀತಿ",
+      "proposed": "ತೆರಿಗೆ ನೀತಿ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "tax p608 ತೆರಿಗೆ, lexical corroboration; compound modern",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "review_cash_sale",
+      "current": "ನಗದು ಮಾರಾಟ ಪರಿಶೀಲಿಸಿ",
+      "proposed": "ನಗದು ಮಾರಾಟ ಪರಿಶೀಲಿಸಿ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "cash p87 ರೊಕ್ಕ/ಕಾಸು readable, modern cash term adapted, sale not independently confirmed",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "billing",
+      "current": "ಬಿಲ್ಲಿಂಗ್",
+      "proposed": "ಬಿಲ್ಲಿಂಗ್",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "account p15 ಲೆಕ್ಕ is different from billing; modern loanword, not dictionary-certified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "purchases",
+      "current": "ಖರೀದಿಗಳು",
+      "proposed": "ಖರೀದಿಗಳು",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "purchase p478 lead but OCR uncertain; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "receipts",
+      "current": "ರಸೀದಿಗಳು",
+      "proposed": "ರಸೀದಿಗಳು",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "receipt p492 lead, OCR imperfect; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "quoted_discount",
+      "current": "ರಿಯಾಯಿತಿ: {amount}",
+      "proposed": "ರಿಯಾಯಿತಿ: {amount}",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "discount p166 lead, old commercial synonyms in OCR; modern draft",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "supplier",
+      "current": "ಪೂರೈಕೆದಾರರು",
+      "proposed": "ಪೂರೈಕೆದಾರ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no exact lead verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "kn",
+      "key": "signin",
+      "current": "ಸೈನ್ ಇನ್ ಮಾಡಿ",
+      "proposed": "ಲಾಗಿನ್ ಮಾಡಿ",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "modern UI action, computer sense not verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "quoted_discount",
+      "current": "छूट: {amount}",
+      "proposed": "छूट: {amount}",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "छूट p70 lead; meaning OCR unreadable",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "tax_policy",
+      "current": "कर नीति",
+      "proposed": "कर नीति",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "कर p54 possible unrelated headwords; not verified",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "receipts",
+      "current": "रसीदें",
+      "proposed": "रसीदें",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no reliable match",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "purchases",
+      "current": "खरीद",
+      "proposed": "खरीद",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no reliable match",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "stock",
+      "current": "स्टॉक",
+      "proposed": "स्टॉक",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "modern retail loanword; no reliable match",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "inventory",
+      "current": "इन्वेंटरी",
+      "proposed": "स्टॉक सूची",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "modern UI adaptation; no reliable match",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "supplier",
+      "current": "आपूर्तिकर्ता",
+      "proposed": "आपूर्तिकर्ता",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "no reliable match",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "cashier",
+      "current": "कैशियर",
+      "proposed": "कैशियर",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "modern role label, no reliable match",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "unit_cost",
+      "current": "प्रति इकाई लागत: {amount}",
+      "proposed": "प्रति इकाई लागत: {amount}",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "मूल्य related p159/167 OCR leads, exact cost sense not confirmed",
+      "independent_review": "pending"
+    },
+    {
+      "locale": "hi",
+      "key": "signin",
+      "current": "साइन इन करें",
+      "proposed": "लॉग इन करें",
+      "status": "retained_pending_independent_review",
+      "reason": "No clear context improvement supported by the bounded review; keep existing draft/fallback.",
+      "evidence_note": "modern UI; old source cannot establish computer sense",
+      "independent_review": "pending"
+    }
+  ]
+}

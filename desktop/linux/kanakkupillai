@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+umask 077
+here=$(CDPATH= cd -P "$(dirname "$0")" && pwd)
+base=${XDG_DATA_HOME:-"$HOME/.local/share"}
+case "$base" in /*) ;; *) echo "XDG_DATA_HOME must be absolute" >&2; exit 1 ;; esac
+export XDG_DATA_HOME="$base"
+export APPDATA="$base"
+export LOCALAPPDATA="$base"
+exec "$here/app/KanakkuPillai" "$@"
